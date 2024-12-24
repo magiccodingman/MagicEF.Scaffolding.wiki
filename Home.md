@@ -21,9 +21,11 @@ The following arguments are to be utilized to achieve the main Magic EF scaffold
 ***
 
 
-# **Experimental arguements:**
+# **Experimental arguments:**
+Everything below is labeled as experimental. The primary Magic EF protocol has been worked with for years which has brought a much higher level of confidence. The following capabilities extend the initial protocol capabilities and are part of the larger vision. But it's important to note that it may potentially change and are more prone to potential errors.
 
 
+***
 
 ### Share DTO Protocol
 An addition to the primary protocol. Simply create a new class library. Your primary class library utilized for scaffolding will reference this new library, but not vice versa. Then Magic EF will automatically build connected interfaces, DTO's, extensions, and much more!
