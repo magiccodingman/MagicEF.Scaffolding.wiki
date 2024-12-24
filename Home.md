@@ -1,6 +1,6 @@
 Welcome to the MagicEF.Scaffolding wiki!
 # **Stable**
-### **Primary EF Scaffolding Protocol:**
+### **Primary EF Scaffolding Protocol**
 The following arguments are to be utilized to achieve the main Magic EF scaffolding protocol.
 
 --ambiguousIndex
