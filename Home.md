@@ -1,5 +1,5 @@
 Welcome to the MagicEF.Scaffolding wiki!
-
+# **Stable**
 ### **Primary EF Scaffolding Protocol:**
 The following arguments are to be utilized to achieve the main Magic EF scaffolding protocol.
 
@@ -21,7 +21,7 @@ The following arguments are to be utilized to achieve the main Magic EF scaffold
 ***
 
 
-# **Experimental arguments:**
+# **Experimental**
 Everything below is labeled as experimental. The primary Magic EF protocol has been worked with for years which has brought a much higher level of confidence. The following capabilities extend the initial protocol capabilities and are part of the larger vision. But it's important to note that it may potentially change and are more prone to potential errors.
 
 
