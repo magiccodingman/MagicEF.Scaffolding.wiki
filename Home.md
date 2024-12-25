@@ -33,3 +33,9 @@ An addition to the primary protocol. Simply create a new class library. Your pri
 --initialShareSetupHandler
 
 --shareScaffoldProtocolHandler
+
+
+***
+
+### Migration Runner
+This is currently hidden. You can request the code meaning you recognize it's extremely experimental and understand the risks! Migration Runner is a process that brings a very similar process as to Code First migrations to database first.
